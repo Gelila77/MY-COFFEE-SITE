@@ -69,3 +69,57 @@ nav a:hover {
     line-height: 2;
     color: #4b2e23;
 }
+/* CAFE DIRECTORY */
+
+.cafes-page {
+    padding: 40px 30px;
+    background-color: #fff8ef;
+    color: #461806;
+    text-align: center;
+}
+
+.cafes-page h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.cafes-page p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.cafes-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: white;
+}
+
+.cafes-page th,
+.cafes-page td {
+    border: 1px solid #c9a994;
+    padding: 15px;
+    text-align: center;
+}
+
+
+.cafes-page th {
+    background-color: #461806;
+    color: white;
+}
+
+.cafes-page tbody tr:nth-child(even) {
+    background-color: #f1e2d5;
+}
+
+.cafes-page tbody tr:hover {
+    background-color: #e4c8b5;
+}
+
+.cafes-page ol {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    color: #4b2e23;
+}
+
