@@ -1,0 +1,1 @@
+The Work and Study Cafe Guide is a website designed to help students and people who work find suitable cafes for studying and working. It provides information about local cafes on Wi-Fi quality, power outlet availability, noise levels and each cafe rules.
